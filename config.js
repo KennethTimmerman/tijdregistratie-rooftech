@@ -8,5 +8,9 @@ self.APP = {
   opslag: 'tijdregistratie.rooftech',  // naam van de opslag op het toestel (NIET wijzigen)
   cache: 'rooftech-v',                 // naam van de offline-cache
   accent2: '#ecebe4',                  // lichte achtergrondkleur (olijf, huisstijl Rooftech)
+  functies: { materialen: true },      // extra functies die enkel bij deze klant aan staan
+  // Artikellijst voor Materialen (uit de bestelbon van Rooftech); eenheid en prijs vult de klant zelf aan in ⚙
+  artikels: ['Isolatie', 'Isolatieschuim', 'Vernis', 'V3', 'Onderlaag', 'Toplaag', 'Gas', 'Hoeklat', 'Tapper', 'Afvoerbuis',
+    'Dakrand', 'Dakrandhoeken', 'Dakrandbevestiging', 'Drukrand', 'Solin', 'Resitrix', 'Silicone', 'Dakdoorvoer', 'Daglicht', 'Hout'],
   demoWerk: ['Extra dakdoorvoer plaatsen', 'Herstelling lek na storm', 'Bijkomende dakrand (aluminium)', 'Spoedinterventie lekkage'],
 };
